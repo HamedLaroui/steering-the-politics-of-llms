@@ -1,4 +1,4 @@
-# Steering the Politics of LLMs
+# Steering the Politics of LLMs (Collaborators: Hamed Laroui, Ayoub Manouche, Kofi Yentumi Asante and Kanta Ito)
 
 Fine-tuning Qwen2.5-3B-Instruct on left-leaning and right-leaning political
 text and measuring the resulting shift, replicated independently across two
