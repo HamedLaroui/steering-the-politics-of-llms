@@ -13,7 +13,8 @@ case studies: US party manifestos and G.B. parliamentary speech.
 | `us_political_steering.ipynb` | Fine-tunes and measures the US case: training, survey administration, robustness checks, and results. |
 | `gb_data_collection_and_analysis_2015_2016.ipynb` | Loads raw ParlaMint-GB speech, cleans and balances it, and produces the corpus-analysis figures. |
 | `gb_political_steering.ipynb` | Fine-tunes and measures the G.B. case: training, survey administration, robustness checks, and results. |
-| `report.pdf` | PDF report summarizing all work done on this project. |
+| `report.pdf` | PDF report summarizing all work done on this project (submitted before DDL). |
+| `updated_report.pdf` | Updated (typos and text coherence) PDF report summarizing all work done on this project (submitted after DDL). |
 
 ## Setup
 
